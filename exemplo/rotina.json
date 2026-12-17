@@ -1,0 +1,16 @@
+{
+  "inhale": 4,
+  "hold": 2,
+  "exhale": 6,
+  "cycles": 10,
+  "sessionsPerDay": 2,
+  "completedDays": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false
+  ]
+}
